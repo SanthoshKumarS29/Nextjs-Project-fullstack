@@ -1,0 +1,60 @@
+
+{
+  "slug": "stablecoin-gateway",
+  "seo": {
+    "title": "Stablecoin Payment Gateway Development | Studio",
+    "description": "Build a stablecoin payment gateway tailored to your business."
+  },
+  "theme": {
+    "primaryColor": "#2457D6",
+    "textColor": "#111827",
+    "backgroundColor": "#FFFFFF"
+  },
+  "sections": [
+    {
+      "id": "hero-main",
+      "type": "hero",
+      "data": {
+        "eyebrow": "PAYMENT INFRASTRUCTURE",
+        "heading": "Power Global Payments with Stablecoins",
+        "description": "Build a payment gateway designed for modern digital transactions.",
+        "ctaText": "Talk to Our Experts",
+        "ctaHref": "/contact"
+      }
+    },
+    {
+      "id": "features-main",
+      "type": "features",
+      "data": {
+        "heading": "Built for Modern Payments",
+        "items": [
+          {
+            "title": "Secure Transactions",
+            "description": "Design reliable transaction workflows."
+          },
+          {
+            "title": "Global Reach",
+            "description": "Support international payment use cases."
+          },
+          {
+            "title": "Flexible Integration",
+            "description": "Integrate payment functionality into your platform."
+          }
+        ]
+      }
+    },
+    {
+      "id": "faq-main",
+      "type": "faq",
+      "data": {
+        "heading": "Frequently Asked Questions",
+        "items": [
+          {
+            "question": "What is a stablecoin payment gateway?",
+            "answer": "It enables businesses to accept and process stablecoin payments."
+          }
+        ]
+      }
+    }
+  ]
+}

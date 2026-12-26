@@ -1,0 +1,196 @@
+{
+  "slug": "brand-identity",
+  "seo": {
+    "title": "Brand Identity Design Services | Build a Memorable Brand",
+    "description": "Create a distinctive brand identity with strategy, logo design, visual systems, and brand guidelines tailored to your business."
+  },
+  "theme": {
+    "primaryColor": "#2457D6",
+    "textColor": "#111827",
+    "backgroundColor": "#FFFFFF"
+  },
+  "sections": [
+    {
+      "id": "hero-main",
+      "type": "hero",
+      "data": {
+        "eyebrow": "BRAND IDENTITY DESIGN",
+        "heading": "Build a Brand People Remember",
+        "description": "We create distinctive brand identities that communicate your purpose, build trust, and help your business stand out across every touchpoint.",
+        "ctaText": "Start Your Brand Project",
+        "ctaHref": "/contact"
+      }
+    },
+    {
+      "id": "value-proposition",
+      "type": "value-proposition",
+      "data": {
+        "heading": "More Than a Logo—A Complete Brand System",
+        "description": "Your brand identity is how customers recognize, understand, and trust your business. We design a cohesive identity that reflects your values and creates a consistent experience across digital and physical channels.",
+        "highlights": [
+          "Clear brand positioning",
+          "Memorable visual identity",
+          "Consistent customer experience",
+          "Scalable design guidelines"
+        ],
+        "ctaText": "See Our Brand Process",
+        "ctaHref": "/our-process"
+      }
+    },
+    {
+      "id": "services-main",
+      "type": "services",
+      "data": {
+        "heading": "What We Deliver",
+        "items": [
+          {
+            "title": "Brand Strategy",
+            "description": "Define your mission, vision, audience, positioning, tone of voice, and core brand values."
+          },
+          {
+            "title": "Logo Design",
+            "description": "Create a versatile, timeless logo system with primary, secondary, and icon-based variations."
+          },
+          {
+            "title": "Visual Identity",
+            "description": "Design color palettes, typography, iconography, imagery style, patterns, and layout principles."
+          },
+          {
+            "title": "Brand Guidelines",
+            "description": "Document clear usage rules so your team and partners can maintain brand consistency."
+          },
+          {
+            "title": "Marketing Assets",
+            "description": "Apply your identity to websites, social media, presentations, packaging, and print materials."
+          },
+          {
+            "title": "Brand Refresh",
+            "description": "Modernize an existing brand while preserving the recognition and equity you have already built."
+          }
+        ]
+      }
+    },
+    {
+      "id": "process-main",
+      "type": "process",
+      "data": {
+        "heading": "Our Brand Identity Process",
+        "items": [
+          {
+            "step": "01",
+            "title": "Discover",
+            "description": "We learn about your business, customers, competitors, goals, and market opportunity."
+          },
+          {
+            "step": "02",
+            "title": "Define",
+            "description": "We shape your brand strategy, personality, messaging direction, and creative brief."
+          },
+          {
+            "step": "03",
+            "title": "Design",
+            "description": "We develop logo concepts, visual directions, typography, colors, and supporting brand elements."
+          },
+          {
+            "step": "04",
+            "title": "Deliver",
+            "description": "We finalize your identity system and provide organized brand assets and guidelines."
+          }
+        ]
+      }
+    },
+    {
+      "id": "why-choose-us",
+      "type": "features",
+      "data": {
+        "heading": "Why Businesses Choose Us",
+        "items": [
+          {
+            "title": "Strategy-First Design",
+            "description": "Every visual decision is grounded in your business goals and audience needs."
+          },
+          {
+            "title": "Distinctive Creative",
+            "description": "We avoid generic templates and create identities designed specifically for your brand."
+          },
+          {
+            "title": "Consistency Across Channels",
+            "description": "Your identity works seamlessly across web, mobile, social media, and offline materials."
+          },
+          {
+            "title": "Future-Ready Systems",
+            "description": "We build flexible brand assets that scale as your products, teams, and markets grow."
+          }
+        ]
+      }
+    },
+    {
+      "id": "cta-mid",
+      "type": "cta",
+      "data": {
+        "heading": "Ready to Create a Stronger Brand?",
+        "description": "Let’s turn your vision into a clear, confident, and memorable brand identity.",
+        "ctaText": "Book a Free Consultation",
+        "ctaHref": "/contact"
+      }
+    },
+    {
+      "id": "testimonials-main",
+      "type": "testimonials",
+      "data": {
+        "heading": "What Our Clients Say",
+        "items": [
+          {
+            "quote": "The team helped us move from an inconsistent visual presence to a clear, professional brand identity. Our marketing materials finally feel connected.",
+            "name": "Client Name",
+            "role": "Founder, Company Name"
+          },
+          {
+            "quote": "They understood our audience and translated our values into a brand system we can confidently use across every channel.",
+            "name": "Client Name",
+            "role": "Marketing Lead, Company Name"
+          }
+        ]
+      }
+    },
+    {
+      "id": "faq-main",
+      "type": "faq",
+      "data": {
+        "heading": "Frequently Asked Questions",
+        "items": [
+          {
+            "question": "What is brand identity?",
+            "answer": "Brand identity is the visual and verbal system that represents your business, including your logo, colors, typography, imagery, tone of voice, and brand guidelines."
+          },
+          {
+            "question": "What is the difference between branding and a logo?",
+            "answer": "A logo is one part of your brand identity. Branding also includes strategy, messaging, visual design, customer experience, and consistent communication across all channels."
+          },
+          {
+            "question": "How long does a brand identity project take?",
+            "answer": "A typical brand identity project can take 4–8 weeks, depending on the scope, number of deliverables, feedback cycles, and whether a brand refresh or full rebrand is required."
+          },
+          {
+            "question": "Do you provide brand guidelines?",
+            "answer": "Yes. We provide practical brand guidelines covering logo usage, colors, typography, imagery, spacing, and examples for digital and print applications."
+          },
+          {
+            "question": "Can you redesign our existing brand?",
+            "answer": "Yes. We can evolve or refresh your current identity while retaining the elements your customers already recognize."
+          }
+        ]
+      }
+    },
+    {
+      "id": "cta-final",
+      "type": "cta",
+      "data": {
+        "heading": "Let’s Build Your Brand Identity",
+        "description": "Tell us about your business and goals. We’ll help you create a brand identity that is clear, credible, and built to grow.",
+        "ctaText": "Get a Project Quote",
+        "ctaHref": "/contact"
+      }
+    }
+  ]
+}
